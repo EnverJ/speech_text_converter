@@ -1,0 +1,62 @@
+{
+  "language": "uz",
+  "text": "  unterwegs 8 M巴 기다� Qin 6 '' tower",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": "  unterwegs",
+      "tokens": [
+        50364,
+        220,
+        36258,
+        50614
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.339925554063585,
+      "compression_ratio": 0.82,
+      "no_speech_prob": 0.5636081695556641
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.0,
+      "end": 14.0,
+      "text": " 8 M巴 기다� Qin",
+      "tokens": [
+        50614,
+        1649,
+        376,
+        38325,
+        31431,
+        26999,
+        51064
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.339925554063585,
+      "compression_ratio": 0.82,
+      "no_speech_prob": 0.5636081695556641
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 14.0,
+      "end": 21.0,
+      "text": " 6 '' tower",
+      "tokens": [
+        51064,
+        1386,
+        12119,
+        10567,
+        51414
+      ],
+      "temperature": 1.0,
+      "avg_logprob": -5.339925554063585,
+      "compression_ratio": 0.82,
+      "no_speech_prob": 0.5636081695556641
+    }
+  ],
+  "created_at": "2025-12-19T05:59:11.537203"
+}
